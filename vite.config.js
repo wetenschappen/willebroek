@@ -22,6 +22,7 @@ export default defineConfig({
         gassenLes2: fileURLToPath(new URL('./gassen/les2/index.html', import.meta.url)),
         gassenSimulatie: fileURLToPath(new URL('./gassen/simulatie/index.html', import.meta.url)),
         gassenProefblok: fileURLToPath(new URL('./gassen/proefblok/index.html', import.meta.url)),
+        krachten: fileURLToPath(new URL('./krachten/index.html', import.meta.url)),
         immuunrespons: fileURLToPath(new URL('./immuunrespons/index.html', import.meta.url)),
       },
       output: {

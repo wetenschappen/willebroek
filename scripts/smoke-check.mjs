@@ -83,6 +83,7 @@ try {
     ['gassen/les2/', 'Gaswet en gemengde oefening — les 2 · 6ELTE / 6IICT'],
     ['gassen/simulatie/', 'Gaswetten: cilinder met zuiger'],
     ['gassen/proefblok/', 'Gassen — compressieproefblok 6ELTE / 6IICT'],
+    ['immuunrespons/', 'Specifieke afweer (3e linie) — 6SPOWE'],
     ['6df/', 'Gas onder druk · ABC-lesbord'],
   ]
   for (const [entry, title] of paths) {
